@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TikTok OAuth Callback — Thai Capital Auto</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.6;
+         max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; color: #1b1b1b; }
+  h1 { font-size: 1.5rem; }
+  code { background: #f2f2f2; padding: .15rem .35rem; border-radius: 3px; word-break: break-all; }
+  #url { display: block; margin-top: .75rem; }
+  .note { color: #555; font-size: .95rem; }
+</style>
+</head>
+<body>
+<h1>Đăng nhập TikTok thành công</h1>
+<p>Sao chép toàn bộ địa chỉ dưới đây và dán vào cửa sổ terminal đang chờ.</p>
+<code id="url"></code>
+<p class="note">Nếu ô trên trống, hãy sao chép thủ công toàn bộ đường dẫn trên thanh địa chỉ của trình duyệt.</p>
+<p class="note">Trang này chỉ hiển thị lại địa chỉ hiện tại. Nó không gửi dữ liệu đi đâu và không lưu gì.</p>
+<script>
+  document.getElementById('url').textContent = window.location.href;
+</script>
+</body>
+</html>
